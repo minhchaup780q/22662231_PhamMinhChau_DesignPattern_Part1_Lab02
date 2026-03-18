@@ -1,14 +1,8 @@
 package factory;
 
-import factory.Transport;
-
-public class Truck implements Transport {
-
-    public Truck() {
-    }
-
+public class Truck implements Transport{
     @Override
     public void delivery() {
-        System.out.println("Delivery by truck");
+        System.out.println("Delivery by truck!");
     }
 }

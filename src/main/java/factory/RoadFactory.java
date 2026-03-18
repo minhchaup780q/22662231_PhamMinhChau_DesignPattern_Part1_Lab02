@@ -1,7 +1,6 @@
 package factory;
 
-public class RoadLogistics extends Logistics {
-
+public class RoadFactory extends Logistics{
     @Override
     public Transport createTransport() {
         return new Truck();

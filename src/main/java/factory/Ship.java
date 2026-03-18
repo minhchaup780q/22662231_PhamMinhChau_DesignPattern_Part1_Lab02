@@ -1,12 +1,8 @@
 package factory;
 
-public class Ship implements Transport {
-
-    public Ship() {
-    }
-
+public class Ship implements Transport{
     @Override
     public void delivery() {
-        System.out.println("Delivery by ship");
+        System.out.println("Delivery by ship!");
     }
 }
